@@ -4,4 +4,4 @@
 * From our understanding, we think that these codes might be missing: 
 - Pause button
 - Display current position
-- Change background colour
+- Change background color.
